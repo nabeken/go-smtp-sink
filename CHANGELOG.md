@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.4](https://github.com/nabeken/go-smtp-sink/compare/v1.0.3...v1.0.4) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update dependency golang to v1.27.5 ([#90](https://github.com/nabeken/go-smtp-sink/issues/90)) ([f756bc6](https://github.com/nabeken/go-smtp-sink/commit/f756bc61d99473ecd5b773550bd822174e5b40e5))
+* **deps:** update github-actions ([#89](https://github.com/nabeken/go-smtp-sink/issues/89)) ([cff6b7e](https://github.com/nabeken/go-smtp-sink/commit/cff6b7e8963af5c8f3dc4e958545207a1ac9902f))
+* **deps:** update github-actions ([#93](https://github.com/nabeken/go-smtp-sink/issues/93)) ([011dc57](https://github.com/nabeken/go-smtp-sink/commit/011dc579048ef82404288bbdee3e68c9154595f9))
+* **deps:** update googleapis/release-please-action digest to 551209b ([#92](https://github.com/nabeken/go-smtp-sink/issues/92)) ([548b503](https://github.com/nabeken/go-smtp-sink/commit/548b5032fa5a87fd738fa66bf0d5c7850f3b4c46))
+
 ## [1.0.3](https://github.com/nabeken/go-smtp-sink/compare/v1.0.2...v1.0.3) (2026-11-19)
 
 
